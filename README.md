@@ -434,8 +434,3 @@ Through this project, the following concepts were implemented:
 # Author
 
 **Priyanshu Sharma**
-
-
-
-
-> Built a production-grade Retrieval Augmented Generation (RAG) system using FAISS, BM25 hybrid retrieval, Cross-Encoder reranking, Google Gemini, and Streamlit. Implemented citation-aware document question answering over PDF knowledge bases, improving retrieval relevance and answer grounding for enterprise document search.
