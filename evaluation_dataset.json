@@ -1,0 +1,14 @@
+[
+    {
+        "question": "What are working hours?",
+        "ground_truth": "Employees work between 9 a.m. and 7 p.m."
+    },
+    {
+        "question": "What is work from home policy?",
+        "ground_truth": "Employees can work from home one day per week."
+    },
+    {
+        "question": "What is bereavement leave?",
+        "ground_truth": "Bereavement leave is granted after the death of a close family member."
+    }
+]
